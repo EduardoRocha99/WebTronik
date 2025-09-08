@@ -1,0 +1,92 @@
+✅ Dados de extração carregados com sucesso do BigQuery.
+🧼 Ambiente limpo e pastas de processamento recriadas.
+--- 🔁 Extração iniciada para o login: TW08626 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW08626. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW07982 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07982. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW07973 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07973. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW07424 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW07424
+🗂️ Arquivos do login: TW07424 organizados para a pasta Geral
+🗂️ Arquivos do login: TW07424 organizados para a pasta Rotina
+--- 🔁 Extração iniciada para o login: TW06812 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW06812
+🗂️ Arquivos do login: TW06812 organizados para a pasta Geral
+🗂️ Arquivos do login: TW06812 organizados para a pasta Rotina
+--- 🔁 Extração iniciada para o login: TW07954 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07954. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW07349 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07349. Erro: [Errno 13] Permission denied: 'C:\\Users\\edrocha\\DEV\\Autobots_Webtran\\Arquivos_Webtran\\Downloads_Webtran\\TW07349_2025-08-29\\SSCFRV32.zip'
+--- 🔁 Extração iniciada para o login: TW07589 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07589. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW07120 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07120. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: None ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: None. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW07756 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07756. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW08029 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW08029
+🗂️ Arquivos do login: TW08029 organizados para a pasta Geral
+🗂️ Arquivos do login: TW08029 organizados para a pasta Rotina
+--- 🔁 Extração iniciada para o login: TW08112 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW08112. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW06646 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW06646. Erro: Locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator("input[name=\"CODTRAN\"]")
+
+--- 🔁 Extração iniciada para o login: TW07591 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW07591
+🗂️ Arquivos do login: TW07591 organizados para a pasta Geral
+🗂️ Arquivos do login: TW07591 organizados para a pasta Rotina
+
+--- 📦 Iniciando a fase de compactação e envio final. ---
+📂 Pasta enviada para o SharePoint Geral.
+📂 Pasta envida para o SharePoint Rotina.
+
+--- 📌 Processo finalizado com sucesso em: 29/08/2025 ---
+⏱️ Tempo total de execução: 00h 11min 58s

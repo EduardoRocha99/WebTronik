@@ -1,0 +1,82 @@
+✅ Dados de extração carregados com sucesso do BigQuery.
+🧼 Ambiente limpo e pastas de processamento recriadas.
+--- 🔁 Extração iniciada para o login: TW08029 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW08029
+🗂️ Arquivos do login: TW08029 organizados para a pasta Geral
+🗂️ Arquivos do login: TW08029 organizados para a pasta Rotina
+--- 🔁 Extração iniciada para o login: TW08626 ---
+❌ Não foi possível realizar o acesso para o Login: TW08626. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW08626:TW02026@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW08626:TW02026@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW07756 ---
+❌ Não foi possível realizar o acesso para o Login: TW07756. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW07756:OS02067@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW07756:OS02067@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW08112 ---
+❌ Não foi possível realizar o acesso para o Login: TW08112. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW08112:Assai50@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW08112:Assai50@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW06646 ---
+❌ Não foi possível realizar o acesso para o Login: TW06646. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW06646:YH23783@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW06646:YH23783@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW07591 ---
+⬇️ Extraindo arquivos... 
+❌ Não foi possível realizar o acesso para o Login: TW07591. Erro: Download.save_as: canceled
+--- 🔁 Extração iniciada para o login: TW07982 ---
+❌ Não foi possível realizar o acesso para o Login: TW07982. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW07982:TW02029@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW07982:TW02029@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW07973 ---
+❌ Não foi possível realizar o acesso para o Login: TW07973. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW07973:TW00612@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW07973:TW00612@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW07424 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW07424
+🗂️ Arquivos do login: TW07424 organizados para a pasta Geral
+🗂️ Arquivos do login: TW07424 organizados para a pasta Rotina
+--- 🔁 Extração iniciada para o login: TW06812 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW06812
+🗂️ Arquivos do login: TW06812 organizados para a pasta Geral
+🗂️ Arquivos do login: TW06812 organizados para a pasta Rotina
+--- 🔁 Extração iniciada para o login: TW07954 ---
+❌ Não foi possível realizar o acesso para o Login: TW07954. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW07954:TW07950@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW07954:TW07950@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW07349 ---
+⬇️ Extraindo arquivos... 
+✅ Extração concluída para o login: TW07349
+🗂️ Arquivos do login: TW07349 organizados para a pasta Geral
+🗂️ Arquivos do login: TW07349 organizados para a pasta Rotina
+--- 🔁 Extração iniciada para o login: TW07589 ---
+❌ Não foi possível realizar o acesso para o Login: TW07589. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW07589:TW02023%40@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW07589:TW02023%40@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: TW07120 ---
+❌ Não foi possível realizar o acesso para o Login: TW07120. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://TW07120:TW07126@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://TW07120:TW07126@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+--- 🔁 Extração iniciada para o login: None ---
+❌ Não foi possível realizar o acesso para o Login: None. Erro: Page.goto: net::ERR_INVALID_AUTH_CREDENTIALS at https://None:None@os390.bradescoseguros.com.br/suporte/OSdown.html
+Call log:
+  - navigating to "https://None:None@os390.bradescoseguros.com.br/suporte/OSdown.html", waiting until "load"
+
+
+--- 📦 Iniciando a fase de compactação e envio final. ---
+📂 Pasta enviada para o SharePoint Geral.
+📂 Pasta envida para o SharePoint Rotina.
+
+--- 📌 Processo finalizado com sucesso em: 27/08/2025 ---
+⏱️ Tempo total de execução: 00h 07min 57s
